@@ -1,0 +1,4 @@
+pandas
+shiny
+matplotlib # For plotting
+plotly # For interactive plots
